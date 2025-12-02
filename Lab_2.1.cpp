@@ -7,7 +7,7 @@
 #include <iostream>
 #include <cmath>
 
-// Test commit
+// master changes
 using namespace std;
 
 int main()
